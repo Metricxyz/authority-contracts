@@ -1,0 +1,33 @@
+[profile.default]
+src = "contracts"
+test = "test"
+script = "script"
+out = "out"
+libs = ["lib"]
+create2_deployer = "0x4e59b44847b379578588920ca78fbf26c0b4956c"
+solc = "0.8.35"
+evm_version = "cancun"
+via_ir = true
+optimizer = true
+optimizer_runs = 99999
+bytecode_hash = "none"
+
+[profile.default.fuzz]
+runs = 1000
+
+[fmt]
+tab_width = 2
+
+[rpc_endpoints]
+ethereum = "${RPC_ETHEREUM}"
+base = "${RPC_BASE}"
+hyperEvm = "${RPC_HYPEREVM}"
+robinhood = "${RPC_ROBINHOOD}"
+arbitrum = "${RPC_ARBITRUM}"
+bnb = "${RPC_BNB}"
+avalanche = "${RPC_AVALANCHE}"
+megaEth = "${RPC_MEGAETH}"
+polygon = "${RPC_POLYGON}"
+monad = "${RPC_MONAD}"
+xLayer = "${RPC_XLAYER}"
+elysium = "${RPC_ELYSIUM}"

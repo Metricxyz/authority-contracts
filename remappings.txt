@@ -1,0 +1,8 @@
+@metric-core/=lib/pool-contracts/contracts/
+@smart-contracts-poc/=lib/oracle-contracts/contracts/
+forge-std/=lib/pool-contracts/lib/forge-std/src/
+solmate/=lib/solmate/src/
+lib/pool-contracts/:@openzeppelin/contracts/=lib/pool-contracts/lib/openzeppelin-contracts/contracts/
+lib/oracle-contracts/:@openzeppelin/contracts/=lib/oracle-contracts/lib/openzeppelin-contracts/contracts/
+lib/oracle-contracts/:@openzeppelin/contracts-upgradeable/=lib/oracle-contracts/lib/openzeppelin-contracts-upgradeable/contracts/
+@openzeppelin/contracts/=lib/pool-contracts/lib/openzeppelin-contracts/contracts/

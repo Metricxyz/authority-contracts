@@ -1,0 +1,8 @@
+cache/
+out/
+.env
+.env.*
+.credentials
+!.env.example
+.DS_Store
+.vscode
