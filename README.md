@@ -5,6 +5,18 @@ Authority contracts and authorized contract helpers for Metric OMM.
 - **Authority contracts:** [`RolesAuthority`](contracts/RolesAuthority.sol), derived from Solmate with two-step ownership, manages permissions for restricted contract actions.
 - **Authorized contract helpers:** contracts granted permissions through the authority to perform specific Metric OMM operations.
 
+## Deployments
+
+Each contract has the same address on every chain: Ethereum (1), BNB Smart Chain (56), Polygon PoS (137), Monad (143), X Layer (196), HyperEVM (999), MegaETH (4326), Robinhood Chain (4663), Base (8453), Arbitrum One (42161), Avalanche C-Chain (43114) and Elysium (99901).
+
+| Contract | Address | Status |
+| --- | --- | --- |
+| `RolesAuthority` | `0x032a22958EE9277eCce675E04e8302B85224a1B0` | Live |
+| `ImmutableAppPoolHelper` | `0x35992C0B0fff645b5EF4Ce4c24AD1f323A873251` | Deployed; authorization pending. Accepts providers from `AnchoredProviderFactory` `0xa18ac3d0E2622C9d53C08967DE04bDb232480f22` |
+| `ProtocolPauseHelper` | `0xdef1000b49c8d5D20E9865589DC075D04F114e41` (deterministic) | Not deployed yet |
+
+Deployment transactions are in [`broadcast/`](broadcast). A helper only acts once `RolesAuthority` authorizes it on the factory; check with `canCall(helper, factory, selector)` before relying on one.
+
 ## Pool helper
 
 [`ImmutableAppPoolHelper`](contracts/helpers/ImmutableAppPoolHelper.sol) provides:
